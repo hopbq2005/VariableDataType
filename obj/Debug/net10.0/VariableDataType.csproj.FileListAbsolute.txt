@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\VariableDataType\bin\Debug\net10.0\VariableDataType.exe
+C:\Users\hopbq\Documents\VariableDataType\bin\Debug\net10.0\VariableDataType.deps.json
+C:\Users\hopbq\Documents\VariableDataType\bin\Debug\net10.0\VariableDataType.runtimeconfig.json
+C:\Users\hopbq\Documents\VariableDataType\bin\Debug\net10.0\VariableDataType.dll
+C:\Users\hopbq\Documents\VariableDataType\bin\Debug\net10.0\VariableDataType.pdb
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.AssemblyInfo.cs
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.dll
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\refint\VariableDataType.dll
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.pdb
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\VariableDataType.genruntimeconfig.cache
+C:\Users\hopbq\Documents\VariableDataType\obj\Debug\net10.0\ref\VariableDataType.dll
